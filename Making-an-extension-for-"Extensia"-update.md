@@ -8,7 +8,7 @@ kPad searches for files in its plugin folder found at:
 - `~/.config/kpad/plugins` on Linux,
 - and `%APPDATA%\Local\kPad\Plugins` on Windows.
 
-It's made so creating an extension is fairly easy. You need two files in a folder:
+It"s made so creating an extension is fairly easy. You need two files in a folder:
 
 ```
 extension_name
@@ -20,15 +20,15 @@ The `metadata.json` contains all the needed metadata for a plugin. Example:
 
 ```json
 {
-   'name': 'MyCoolKPadPlugin',
-   'author': 'MyCoolUsername',
-   'version': '6.7',
-   'website': 'https://github.com/MyCoolUsername/MyCoolKPadPlugin/',
-   'desc': 'Makes all text uppercase.'
+   "name": "MyCoolKPadPlugin",
+   "author": "MyCoolUsername",
+   "version": "6.7",
+   "website": "https://github.com/MyCoolUsername/MyCoolKPadPlugin/",
+   "desc": "Makes all text uppercase."
 }
 ```
 
-Fairly easy. The logic (`logic.py`) isn't hard either. An example:
+Fairly easy. The logic (`logic.py`) isn"t hard either. An example:
 ```python
 def action(textbox):
     text_in_box = textbox.get_text_from_box() # This will return a string.
@@ -59,7 +59,7 @@ parent = editor._appinstance
 def action():
     parent = editor._appinstance
     hello_frame = editor.Widget_Frame(parent)
-    hello_world = editor.Widget_Label(parent, 'Hello World!')
+    hello_world = editor.Widget_Label(parent, "Hello World!")
     hello_frame.pack(padx=5, pady=5)
     hello_world.pack(padx=5, pady=5)
 ```
